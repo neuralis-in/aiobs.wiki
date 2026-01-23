@@ -21,9 +21,9 @@ Feel free to propose any project idea that you like to improve aiobs, for exampl
 Potential mentors:
 
 * Parth Mistry
+* Harshita Kalani
 * Aman Bhansali
 * Pranav Goswami
-* Harshita Kalani
 * Jaysukh Makvana
 
 ---
