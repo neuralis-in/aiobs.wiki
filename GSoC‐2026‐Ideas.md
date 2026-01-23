@@ -1,5 +1,3 @@
-# GSoC 2026 Project Ideas - aiobs
-
 aiobs is a lightweight Python library that adds **observability** to AI/LLM applications. Trace every call, capture inputs/outputs, measure latency, and debug failures—with just 3 lines of code.
 
 We are participating in GSoC 2026 and welcome students who are interested in AI/LLM observability, evaluation frameworks, and developer tooling.
