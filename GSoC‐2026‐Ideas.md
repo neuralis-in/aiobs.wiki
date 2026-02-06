@@ -60,7 +60,7 @@ Currently, aiobs supports OpenAI, Google Gemini, and Anthropic. This project aim
 
 **Difficulty:** Intermediate, 175-350 hours
 
-**Mentors:** Pranav Goswami
+**Mentors:** Pranav Goswami, Harshita Kalani
 
 ---
 
@@ -89,7 +89,7 @@ Extend the existing evaluation framework (`aiobs.evals`) with new evaluators for
 
 **Difficulty:** Intermediate/Hard, 350 hours
 
-**Mentors:** Pranav Goswami
+**Mentors:** Pranav Goswami, Jaysukh Makwana
 
 ---
 
@@ -118,7 +118,7 @@ Build a web-based dashboard for visualizing traces, evaluations, and metrics in 
 
 **Difficulty:** Intermediate/Hard, 350 hours
 
-**Mentors:** Pranav Goswami
+**Mentors:** Harshita Kalani, Jaysukh Makwana
 
 ---
 
@@ -147,7 +147,7 @@ Implement the `enh_prompt` (enhanced prompt) system for automatic prompt optimiz
 
 **Difficulty:** Hard, 350 hours
 
-**Mentors:** Pranav Goswami
+**Mentors:** Aman Bhansali, Parth Mistry
 
 ---
 
@@ -175,7 +175,7 @@ Build a specialized evaluation suite for Retrieval-Augmented Generation (RAG) sy
 
 **Difficulty:** Intermediate/Hard, 350 hours
 
-**Mentors:** Pranav Goswami
+**Mentors:** Pranav Goswami, Parth Mistry
 
 ---
 
@@ -210,7 +210,7 @@ Add comprehensive support for tracing and evaluating multi-agent AI systems.
 
 **Difficulty:** Hard, 350 hours
 
-**Mentors:** Pranav Goswami
+**Mentors:** Pranav Goswami, Jaysukh Makwana
 
 ---
 
@@ -241,7 +241,7 @@ Implement comprehensive cost tracking across all supported LLM providers.
 
 **Difficulty:** Intermediate, 175 hours
 
-**Mentors:** Pranav Goswami
+**Mentors:** Parth Mistry, Pranav Goswami
 
 ---
 
@@ -270,7 +270,7 @@ Extend the exporter system with support for more destinations.
 
 **Difficulty:** Intermediate, 175-350 hours
 
-**Mentors:** Pranav Goswami
+**Mentors:** Jaysukh Makwana, Pranav Goswami
 
 ---
 
@@ -299,7 +299,7 @@ Add comprehensive support for streaming LLM responses.
 
 **Difficulty:** Intermediate, 175 hours
 
-**Mentors:** Pranav Goswami
+**Mentors:** Harshita Kalani, Parth Mistry
 
 ---
 
@@ -331,7 +331,7 @@ Extend the drop-in memory system with advanced features.
 
 **Difficulty:** Intermediate/Hard, 350 hours
 
-**Mentors:** Pranav Goswami
+**Mentors:** Jaysukh Makwana, Pranav Goswami
 
 ---
 
@@ -362,7 +362,7 @@ Build a command-line interface for common aiobs operations.
 
 **Difficulty:** Intermediate, 175 hours
 
-**Mentors:** Pranav Goswami
+**Mentors:** Harshita Kalani, Pranav Goswami
 
 ---
 
@@ -389,7 +389,7 @@ Implement data anonymization and privacy features for sensitive deployments.
 
 **Difficulty:** Intermediate, 175 hours
 
-**Mentors:** Pranav Goswami
+**Mentors:** Aman Bhansali, Parth Mistry, Pranav Goswami
 
 ---
 
@@ -418,7 +418,7 @@ Build integrations with popular AI/LLM frameworks.
 
 **Difficulty:** Intermediate, 175-350 hours
 
-**Mentors:** Pranav Goswami
+**Mentors:** Parth Mistry, Jaysukh Makwana
 
 ---
 
@@ -445,7 +445,7 @@ Create a benchmark suite for LLM observability overhead measurement.
 
 **Difficulty:** Intermediate, 175 hours
 
-**Mentors:** Pranav Goswami
+**Mentors:** Parth Mistry
 
 ---
 
@@ -500,4 +500,4 @@ Improve overall test coverage and documentation quality.
 
 ---
 
-*Last updated: January 2026*
+*Last updated: February 2026*
